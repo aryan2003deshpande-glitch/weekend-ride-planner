@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101b2a"><meta name="description" content="Offline-ready Pune weekend motorcycle ride planner">
+<link rel="manifest" href="manifest.json"><link rel="icon" href="icon.svg" type="image/svg+xml">
+<title>Weekend Ride | Pune → Mutha</title>
+<style>
+:root{--bg:#0b1220;--panel:#121e30;--panel2:#17263b;--line:#2a3a50;--ink:#edf4fb;--muted:#9aacc2;--gold:#f2b84b;--mint:#70d6b0;--red:#ff8d83}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% -10%,#233956 0,transparent 38%),var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+header{padding:26px 18px 18px;max-width:1050px;margin:auto}.eyebrow{color:var(--gold);font-size:11px;font-weight:800;letter-spacing:.18em;text-transform:uppercase}
+h1{font-size:clamp(28px,6vw,46px);line-height:1.05;margin:8px 0}.sub{color:var(--muted);max-width:650px}
+main{max-width:1050px;margin:auto;padding:0 16px 60px}.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:12px}
+.card{background:linear-gradient(145deg,var(--panel),#101a2a);border:1px solid var(--line);border-radius:18px;padding:17px;margin-bottom:12px}
+.metric{font-size:28px;font-weight:800}.small{font-size:12px;color:var(--muted)}.tag{display:inline-flex;border:1px solid #3b4b61;border-radius:99px;padding:4px 9px;font-size:11px;color:#c8d5e5;margin:3px 4px 0 0}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+a.btn,button{background:var(--gold);color:#1b1a15;border:0;border-radius:11px;padding:10px 13px;font-weight:800;text-decoration:none;font-size:13px;cursor:pointer}
+a.secondary,button.secondary{background:#20324a;color:var(--ink);border:1px solid #3a506b}
+nav{display:flex;gap:7px;overflow:auto;padding:4px 0 13px;position:sticky;top:0;background:#0b1220ee;backdrop-filter:blur(12px);z-index:4}
+nav button{white-space:nowrap;background:#1a2a40;color:#b8c8da;border:1px solid var(--line)}nav button.active{background:var(--gold);color:#1b1a15}
+section[hidden]{display:none}.section-title{font-size:21px;margin:7px 0 12px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.stop{display:grid;grid-template-columns:40px 1fr;gap:10px;padding:13px 0;border-bottom:1px solid var(--line)}.stop:last-child{border:0}
+.num{height:32px;width:32px;border-radius:10px;background:#273b55;color:var(--gold);display:grid;place-items:center;font-weight:900}
+.stop h3{margin:0;font-size:15px}.stop p{margin:3px 0;color:var(--muted);font-size:12px}.stop .actions{margin-top:7px}
+input,select{background:#0c1726;border:1px solid #34475e;color:var(--ink);padding:10px;border-radius:9px;width:100%;min-width:0}
+label{font-size:12px;color:var(--muted);display:block;margin:8px 0 4px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.check{display:flex;gap:9px;align-items:flex-start;padding:9px 0;border-bottom:1px solid var(--line);color:#dce6f1}
+.check input{width:auto;margin-top:4px;accent-color:var(--mint)}
+.notice{border-left:3px solid var(--gold);padding:10px 12px;background:#201f1b;border-radius:8px;color:#e8d9b9;font-size:12px}
+.status{color:var(--mint);font-size:12px}.muted{color:var(--muted)}.total{font-size:25px;font-weight:850;color:var(--gold)}
+footer{max-width:1050px;margin:auto;padding:0 18px 35px;color:var(--muted);font-size:11px}
+@media(max-width:680px){.hero,.grid{grid-template-columns:1fr}.metric{font-size:25px}.card{padding:15px}}
+</style></head>
+<body>
+<header>
+ <div class="eyebrow">Sunday ride plan · Pune / Mulshi belt</div>
+ <h1>Ride beyond the city.</h1>
+ <div class="sub">Two riders. One meetup. A sunrise stop and a scenic loop towards Mutha. Your plan is saved on this device for offline access.</div>
+ <div class="actions"><span class="tag">🏍 Two-rider plan</span><span class="tag">🌅 Sunrise departure</span><span class="tag">📴 Offline itinerary</span></div>
+</header>
+<main>
+ <div class="hero">
+  <div class="card"><div class="small">CONFIRMED MEETUP</div><div class="metric">Chandani Chowk</div><div class="small">Bavdhan / Kothrud, Pune · Common regroup point</div>
+   <div class="actions"><a class="btn" target="_blank" rel="noopener" href="https://maps.app.goo.gl/Dd5xgczrF8i59axx9?g_st=ac">Open meetup pin ↗</a><a class="btn secondary" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Chandani+Chowk,+Pune">Directions ↗</a></div>
+  </div>
+  <div class="card"><div class="small">VERIFIED ROUTE SECTION</div><div class="metric">19.4 km</div><div class="small">Chandani Chowk → Cycling Sunrise Point, Mutha</div><div class="small">Approx. 37 min by road · route calculation; excludes stops.</div></div>
+ </div>
+ <nav aria-label="Planner sections">
+  <button class="active" data-tab="overview">Overview</button><button data-tab="route">Route & stops</button><button data-tab="schedule">Schedule</button><button data-tab="food">Food plan</button><button data-tab="expenses">Expenses</button><button data-tab="checklist">Bike checklist</button><button data-tab="offline">Offline & safety</button>
+ </nav>
+ <section id="overview">
+  <h2 class="section-title">Your ride at a glance</h2>
+  <div class="grid">
+   <div class="card"><div class="small">RIDER 1 · YOU</div><h2>Bhujbal Township</h2><p class="small">Mahatma Society, Kothrud · Start independently and ride to Chandani Chowk.</p><a class="btn secondary" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&origin=Bhujbal+Township,+Mahatma+Society,+Kothrud,+Pune&destination=Chandani+Chowk,+Pune">Route to meetup ↗</a></div>
+   <div class="card"><div class="small">RIDER 2 · BROTHER</div><h2>Westend Mall</h2><p class="small">Aundh, Pune · Start independently and ride to Chandani Chowk.</p><a class="btn secondary" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&origin=Westend+Mall,+Aundh,+Pune&destination=Chandani+Chowk,+Pune">Route to meetup ↗</a></div>
+  </div>
+  <div class="card"><h2>After the meetup</h2><p class="muted">Regroup at Chandani Chowk, then ride together to Cycling Sunrise Point, Mutha. Continue through the saved itinerary, then return to Kothrud.</p>
+   <div class="actions"><a class="btn" target="_blank" rel="noopener" href="https://maps.app.goo.gl/wFQYY9qGpNs4S4a6A?g_st=ac">Sunrise point pin ↗</a><a class="btn secondary" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&origin=Chandani+Chowk,+Pune&destination=FJ7J%2B4QF,+Mutha,+Maharashtra">Navigate to sunrise ↗</a></div>
+  </div>
+  <div class="notice">Route note: the verified Chandani Chowk → Cycling Sunrise Point leg is approximately 19.4 km / 37 min. The complete loop distance and later legs are intentionally not stated as verified until each ambiguous stop pin is checked.</div>
+ </section>
+ <section id="route" hidden>
+  <h2 class="section-title">Route & stop sequence</h2>
+  <div class="card" id="stops"></div>
+  <div class="card"><h3>Open full route in Google Maps</h3><p class="small">This opens a multi-stop directions request. Google Maps may adjust the road choice based on live conditions.</p><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&origin=Chandani+Chowk,+Pune&destination=Bhujbal+Township,+Kothrud,+Pune&waypoints=FJ7J%2B4QF,+Mutha,+Maharashtra%7CTemghar+Dam,+Mulshi%7CHadashi+Lake,+Mulshi%7CUrawade+Lake,+Pune%7CHotel+Mulshi+Pattern,+Mulshi">Open route in Maps ↗</a></div>
+ </section>
+ <section id="schedule" hidden>
+  <h2 class="section-title">Sunday timeline</h2><div class="card" id="timeline"></div>
+  <p class="small">Times reflect the itinerary previously supplied in your screenshots and are planning targets, not live travel-time guarantees. Add buffer for road conditions and photo stops.</p>
+ </section>
+ <section id="food" hidden>
+  <h2 class="section-title">Food & break plan</h2>
+  <div class="card"><div class="small">BREAKFAST · AFTER SUNRISE POINT / BEFORE TEMGHAR</div><h3>Primary: Amruteshwar Snacks Centre, Mutha</h3><p class="small">Planned 7:10–7:40 AM in the original itinerary. Opening time and current operation need confirmation before ride day.</p>
+  <div class="tag">1 · Primary choice</div><div class="tag">2 · Shreepad Hotel, Lavale Phata</div><div class="tag">3 · Sudamache Pohe, Kothrud</div>
+  <p class="small">Alternatives are not yet route- or opening-hour verified. Choose one breakfast stop only; avoid adding a second breakfast stop.</p></div>
+  <div class="card"><div class="small">LUNCH · ORIGINAL PLAN</div><h3>Hotel Mulshi Pattern</h3><p class="small">Planned 11:20 AM–12:30 PM. Alternative noted in the source itinerary: Jijja Dhaba near Bhare Bridge, Pirangut. Confirm Sunday opening and menu before departure.</p>
+  <p class="small">Original meal ideas: pohe, misal pav, vada pav and chai for breakfast; Maharashtrian thali / bhakri-based meal for lunch. Non-veg menu availability is not assumed.</p></div>
+ </section>
+ <section id="expenses" hidden>
+  <h2 class="section-title">Shared ride expenses</h2><div class="card">
+   <div class="row"><div><label for="fuel">Fuel (₹)</label><input id="fuel" type="number" min="0" value="0"></div><div><label for="foodcost">Food & drinks (₹)</label><input id="foodcost" type="number" min="0" value="0"></div><div><label for="parking">Parking / entry (₹)</label><input id="parking" type="number" min="0" value="0"></div><div><label for="misc">Other (₹)</label><input id="misc" type="number" min="0" value="0"></div></div>
+   <hr style="border:0;border-top:1px solid var(--line);margin:16px 0"><div class="small">TOTAL SHARED EXPENSE</div><div class="total" id="grand">₹0</div><div class="small">Equal split per rider</div><div class="metric" id="share">₹0</div><button class="secondary" id="resetExpenses">Reset amounts</button>
+  </div><p class="small">Enter actual costs on the day. No fuel price, mileage, food bill or entry fee has been invented.</p>
+ </section>
+ <section id="checklist" hidden>
+  <h2 class="section-title">Before-you-ride checklist</h2><div class="card" id="checks"></div>
+ </section>
+ <section id="offline" hidden>
+  <h2 class="section-title">Offline mode & safety</h2><div class="card">
+   <h3>What works offline</h3><p class="muted">After this app has been opened once while online, its interface, itinerary, checklist and expense calculator can be cached on this device. Your expense entries are saved locally.</p>
+   <h3>What still needs connectivity</h3><p class="muted">Google Maps links, live traffic, rerouting, business hours and online map tiles require internet. Download the relevant Pune–Mulshi offline area in Google Maps before leaving. This app does not contain a full offline road-routing engine.</p>
+   <div class="notice">Safety: Chandani Chowk is a complex, high-traffic interchange. Agree on a precise safe stopping/parking spot away from the carriageway; do not wait on a flyover, ramp or highway shoulder. Wear helmets, carry valid documents, keep phones charged, and do not ride while viewing the screen.</div>
+   <p class="small" id="net">Checking connection…</p><button id="install" hidden>Install app</button>
+  </div>
+ </section>
+</main>
+<footer>Weekend Ride Planner · Pune · Built for two riders. Stop locations, opening hours and later route legs should be confirmed before departure. Keep both riders’ phones charged and download offline maps separately.</footer>
+<script>
+const stops=[
+["Chandani Chowk meetup","5:50–6:00 AM","Common regroup point · exact shared pin supplied","https://maps.app.goo.gl/Dd5xgczrF8i59axx9?g_st=ac"],
+["Pirangut refuel & quick check","6:15–6:20 AM","Fuel top-up; chain, mirrors and tyre check","https://www.google.com/maps/search/?api=1&query=petrol+pump+Pirangut+Pune"],
+["Cycling Sunrise Point, Mutha","6:25–7:05 AM","Sunrise, valley views and photography · exact pin supplied","https://maps.app.goo.gl/wFQYY9qGpNs4S4a6A?g_st=ac"],
+["Amruteshwar Snacks Centre, Mutha","7:10–7:40 AM","Primary breakfast stop · verify opening before ride day","https://www.google.com/maps/search/?api=1&query=Amruteshwar+Snacks+Centre+Mutha"],
+["Temghar Dam viewpoint","8:05–8:40 AM","Dam and backwater viewpoint · confirm safe public access","https://www.google.com/maps/search/?api=1&query=Temghar+Dam+viewpoint+Mulshi"],
+["Hadashi Lake viewpoint","9:05–9:55 AM","Lakeside break and group photos · exact pin to verify","https://www.google.com/maps/search/?api=1&query=Hadashi+Lake+Mulshi"],
+["Urawade Lake","10:20–11:00 AM","Quiet stop and final regroup · exact pin to verify","https://www.google.com/maps/search/?api=1&query=Urawade+Lake+Pune"],
+["Hotel Mulshi Pattern / Jijja Dhaba","11:20 AM–12:30 PM","Lunch choice; verify selected branch and Sunday hours","https://www.google.com/maps/search/?api=1&query=Hotel+Mulshi+Pattern+Pune"],
+["Return to Bhujbal Township","12:35–1:05 PM","Return target from original plan; allow adequate riding buffer","https://www.google.com/maps/dir/?api=1&destination=Bhujbal+Township,+Kothrud,+Pune"]
+];
+const stopsEl=document.querySelector("#stops");
+stopsEl.innerHTML=stops.map((s,i)=>`<div class="stop"><div class="num">${String(i+1).padStart(2,"0")}</div><div><h3>${s[0]}</h3><p>${s[1]} · ${s[2]}</p><div class="actions"><a class="btn secondary" target="_blank" rel="noopener" href="${s[3]}">Open location / directions ↗</a></div></div></div>`).join("");
+document.querySelector("#timeline").innerHTML=stops.map((s,i)=>`<div class="stop"><div class="num">${i+1}</div><div><h3>${s[1]}</h3><p>${s[0]}</p></div></div>`).join("");
+const items=["Both riders confirm departure and meetup time","Helmet, gloves and riding jacket","Tyre pressure and visible tyre condition","Brakes, lights, indicators and horn","Engine oil / coolant as applicable","Chain condition and lubrication","Fuel level and reserve plan","Mirrors, number plate and documents","Phone charged; power bank and cable","Water, basic first-aid kit and puncture support","Emergency contact shared between riders","Google Maps offline area downloaded"];
+const checkEl=document.querySelector("#checks");
+checkEl.innerHTML=items.map((v,i)=>`<label class="check"><input type="checkbox" data-check="${i}"><span>${v}</span></label>`).join("");
+document.querySelectorAll("nav button").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll("nav button").forEach(x=>x.classList.toggle("active",x===b));document.querySelectorAll("main section").forEach(s=>s.hidden=s.id!==b.dataset.tab);}));
+const ids=["fuel","foodcost","parking","misc"];function calc(){let n=ids.reduce((a,id)=>a+(Number(document.getElementById(id).value)||0),0);document.querySelector("#grand").textContent="₹"+n.toLocaleString("en-IN");document.querySelector("#share").textContent="₹"+(n/2).toLocaleString("en-IN",{maximumFractionDigits:2});ids.forEach(id=>localStorage.setItem("ride-"+id,document.getElementById(id).value));}
+ids.forEach(id=>{let el=document.getElementById(id);el.value=localStorage.getItem("ride-"+id)||0;el.addEventListener("input",calc)});calc();
+document.querySelector("#resetExpenses").onclick=()=>{ids.forEach(id=>{document.getElementById(id).value=0;localStorage.removeItem("ride-"+id)});calc()};
+document.querySelectorAll("[data-check]").forEach(el=>{let k="ride-check-"+el.dataset.check;el.checked=localStorage.getItem(k)==="1";el.addEventListener("change",()=>localStorage.setItem(k,el.checked?"1":"0"))});
+function net(){document.querySelector("#net").textContent=navigator.onLine?"Online · map links can open":"Offline · saved itinerary and checklist remain available"}window.addEventListener("online",net);window.addEventListener("offline",net);net();
+let installEvent;window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();installEvent=e;document.querySelector("#install").hidden=false});document.querySelector("#install").onclick=async()=>{if(installEvent){installEvent.prompt();await installEvent.userChoice;installEvent=null;document.querySelector("#install").hidden=true}};
+if("serviceWorker" in navigator)window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));
+</script></body></html>
