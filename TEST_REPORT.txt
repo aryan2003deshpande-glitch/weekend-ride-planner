@@ -1,0 +1,25 @@
+OFFBEAT TRAILS — PACKAGE VALIDATION REPORT
+
+Package tested: Offbeat_Trails_Secure_Upgrade_Chandani_Photo.zip
+Test date: 2026-12-24
+
+PASSED
+- ZIP CRC/integrity check.
+- Archive extraction.
+- HTML file present.
+- One inline JavaScript block extracted and passed Node.js syntax validation.
+- PWA manifest, service worker, SVG icon and image assets present.
+- Personal Mulshi collage and user-supplied Chandani Chowk photo present.
+
+NOT VERIFIED / NOT INCLUDED AS COMPLETE
+- Full Maharashtra-wide researched destination catalogue.
+- Complete verified fort histories and trekking GPX/trail geometry.
+- Exhaustive bike/car routes and family picnic directory.
+- Commercial image licensing for all remote/third-party images.
+- Live AI chatbot or secure backend.
+- Real-world route accuracy, access permissions, fees, operating hours or safety conditions.
+- Successful decryption/unlock and persistence test of the private vault (requires user passphrase in a controlled browser test).
+- End-to-end Android/iOS device testing, accessibility audit, penetration test or store approval.
+
+This is a validated existing preview package, NOT a final release meeting the full Maharashtra product specification.
+Do not overwrite the live repository until the private vault has been tested and a backup has been made.
