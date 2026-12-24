@@ -1,17 +1,1 @@
-{
-  "name": "Weekend Ride Planner \u2013 Pune to Mutha",
-  "short_name": "Weekend Ride",
-  "start_url": "./index.html",
-  "display": "standalone",
-  "background_color": "#0b1220",
-  "theme_color": "#101b2a",
-  "description": "Offline-ready two-rider motorcycle trip planner",
-  "icons": [
-    {
-      "src": "icon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any maskable"
-    }
-  ]
-}
+{"name":"Offbeat Trails – Pune & Mumbai","short_name":"Offbeat Trails","description":"Bike rides, Sahyadri treks and one-day escapes around Pune and Mumbai.","start_url":"./","scope":"./","display":"standalone","background_color":"#08121d","theme_color":"#101b2a","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}

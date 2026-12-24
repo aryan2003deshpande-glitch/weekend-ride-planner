@@ -1,0 +1,20 @@
+OFFBEAT TRAILS FRIENDS PREVIEW — BUILD CHECK
+
+PASSED
+- Extracted source preview archive successfully.
+- Preserved original index.html JavaScript and encrypted vault blob without editing the script.
+- Replaced personal Mulshi collage with the updated user-provided collage.
+- Retained the separate Chandani Chowk user photograph.
+- Added three locally stored scenic image assets and a Discover image strip.
+- Updated service-worker cache name to trigger fresh cache activation.
+- Required PWA files and local images present.
+- ZIP CRC/integrity check and HTML/JS syntax check passed.
+
+NOT VERIFIED
+- User passphrase unlock and vault persistence on the user's Android device.
+- Full browser interaction testing after deployment.
+- Third-party image hosting uptime/licensing.
+- Real-world route, access, hours, fees, weather, and trail safety data.
+- Full exhaustive Maharashtra catalogue or AI backend.
+
+IMPORTANT: User photos are included at the user's request. GitHub Pages is public; these photos can be viewed/downloaded by visitors.

@@ -1,33 +1,32 @@
-WEEKEND RIDE PLANNER – PUNE / MUTHA
+OFFBEAT TRAILS — FRIENDS PREVIEW (PUNE & MAHARASHTRA STARTER)
 
-Files:
-- index.html: complete responsive app
-- manifest.json: install metadata
-- sw.js: app-shell offline cache
-- icon.svg: app icon
-- ride-hero.webp: cinematic motorcycle and Western Ghats hero background
+This package is based on the Chrome-tested Offbeat Trails preview supplied by the user. It retains the existing working interface, route planner, destination cards, personal Mulshi vault code, and encrypted vault payload. It adds the user's updated seven-panel Mulshi collage, retains the separate Chandani Chowk photograph, adds locally stored scenic motorcycle imagery, and updates the service-worker cache version.
 
-How to use:
-1. Open index.html in a browser for a quick local preview (some browsers restrict PWA installation from file://).
-2. To install as a PWA on Android, host this folder on an HTTPS static host (for example GitHub Pages or Netlify), open its URL in Chrome, then choose Install app / Add to Home screen.
-3. Open it once online so the service worker caches the app shell. Expenses and checklist state are saved locally on that device.
+FEATURES IN THIS PREVIEW
+- Discover, bike rides, trips, trekking, one-day picnics, personal Mulshi trip, route planner, and safety/sources sections.
+- Existing catalogue: 11 ride/trip ideas, 25 trek entries, and 10 picnic ideas as represented in the original preview. This is a starter catalogue, not an exhaustive Maharashtra directory.
+- User-entered origin or optional device location; directions open in Google Maps.
+- Personal Mulshi itinerary protected by the existing client-side AES-GCM vault. This package preserves the original encrypted payload and vault code; the builder has not independently tested the passphrase unlock on the user's phone.
+- Updated personal collage and user-supplied Chandani Chowk image included.
+- Scenic motorcycle imagery stored locally and included in the PWA cache. The newly added scenic visuals are illustrative artwork, not documentary photographs of verified destinations or exact motorcycle models.
 
-Offline limitations:
-- The itinerary, checklist, app interface and expense calculator work offline after first load.
-- Google Maps links, live traffic, online map tiles, live rerouting and current business hours require connectivity.
-- Download the relevant offline map area separately in Google Maps. This app does not bundle an offline road graph or turn-by-turn routing engine.
+PUBLISHING TO THE EXISTING GITHUB PAGES REPOSITORY
+1. Make/keep a backup of the repository before replacing files.
+2. Extract this ZIP. The files are directly at the top level of the extracted folder.
+3. In GitHub, open the repository's main branch and choose Add file > Upload files.
+4. Select all files inside the extracted folder (not the ZIP and not the containing folder). Upload them to the repository root, alongside index.html.
+5. Commit changes. Do not delete unrelated repository files.
+6. After Pages deploys, close the old installed PWA and open the site online once so the updated service-worker cache activates. If old content persists, clear site data for this website and reload.
 
-Accuracy notes:
-- Chandani Chowk -> Cycling Sunrise Point, Mutha was route-calculated at approximately 19.4 km / 37 minutes by car; duration excludes stops.
-- The remainder of the old itinerary is preserved as a working plan from the earlier screenshots. Stop pins and later route legs have not all been independently verified; Google Maps search links are provided where exact pins were not supplied.
-- Breakfast/lunch opening hours are not asserted. Confirm before departure.
-- Schedule is a planning target from the original itinerary, not a live ETA guarantee.
+PUBLICATION & PRIVACY
+- GitHub Pages serves a public website. The included Chandani Chowk photograph and Mulshi collage will be publicly accessible to anyone who can access the repository/site. Only publish them if you are comfortable with that.
+- The encrypted vault payload is included, but client-side encryption is not account-based access control. Anyone with the passphrase can decrypt it. Avoid unlocking on shared or compromised devices.
+- Do not put personal home addresses or secrets in public plaintext files.
 
-Update note: This refreshed package changes the service-worker cache version to v2 so updated assets can replace the previously cached app shell after the updated files are published.
-
-
-PROFESSIONAL VISUAL UPDATE
-The app now includes three locally bundled, AI-generated scenic motorcycle-tour images. The hero and photo strip work offline after the updated app shell is cached. The motorcycles are illustrative: the first is styled as a classic retro 350 roadster and the second as a modern TVS-like street/scrambler bike; the second bike's exact model is not confirmed.
-
-PUBLISHING AN UPDATE
-Upload and commit every file in this folder to the ROOT of the existing weekend-ride-planner GitHub repository, replacing files with the same names. Keep the existing README.md. GitHub Pages will publish the update at the same URL. On phones, close and reopen the installed app while online; if an older cached version remains, refresh once or clear that site's cached data.
+LIMITATIONS / NOT CLAIMED AS VERIFIED
+- This is a personal/friends preview, not a finished commercial or app-store release.
+- No live AI chatbot/backend is included.
+- No complete Maharashtra-wide directory, verified GPX trail geometry, live road closures, real-time business hours, permits, fees, or emergency service data are guaranteed.
+- Some destination-card photographs in the existing catalogue load from third-party image hosts and may require internet access; their reuse/licensing should be checked before public commercial use.
+- Google Maps links provide external navigation; this app is not a turn-by-turn offline navigation engine.
+- The ZIP, HTML/JS syntax, local asset presence, and archive integrity were checked. A full real-device end-to-end test, vault unlock/persistence test, accessibility audit, and security assessment remain outstanding.
